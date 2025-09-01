@@ -1,0 +1,21 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+using Atividade_1._09.BibliotecaApp;
+
+namespace Atividade_1._09
+{
+    public class Emprestimo
+    {
+        public Livro LivroEmprestado { get; set; }
+        public Usuario Usuario { get; set; }
+        public DateTime DataEmprestimo { get; set; }
+        public DateTime DataDevolucao { get; set; }
+
+        public void MostrarDetalhes()
+        {
+            Console.WriteLine($"Livro: {LivroEmprestado.Titulo}, Usuário: {Usuario.Nome}, Devolução: {DataDevolucao.ToShortDateString()}");
+        }
+    }
+}
